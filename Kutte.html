@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Endless Scroll 😂</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    background:linear-gradient(#111,#333,#111);
+    color:white;
+}
+
+h1{
+    position:sticky;
+    top:0;
+    background:black;
+    padding:20px;
+}
+
+.box{
+    height:1000px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    border-bottom:3px solid white;
+}
+
+.box:nth-child(odd){
+    background:#222;
+}
+
+.box:nth-child(even){
+    background:#444;
+}
+</style>
+
+</head>
+<body>
+
+<h1>👇 Keep Scrolling... You're Almost There! 👇</h1>
+
+<script>
+for(let i=1;i<=100;i++){
+
+document.write(`
+<div class="box">
+<h2>Section ${i}</h2>
+<p>You still haven't reached the end 😂</p>
+</div>
+`);
+
+}
+
+document.write(`
+<div class="box">
+<h1>🎉 Congratulations! You reached the end!</h1>
+</div>
+`);
+</script>
+
+</body>
+</html>
